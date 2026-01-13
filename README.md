@@ -1,2 +1,2 @@
-# qBittorrent-master
-qbittorrent with approximately 80 plug-ins
+# my-qbittorrent-setup
+This is a fork of qBittorrent where I integrated and configured 80+ search plugins for optimal performance.
